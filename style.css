@@ -1,0 +1,81 @@
+/* Grundlayout */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #87ceeb, #f0f9ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container */
+.app-container {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Überschrift */
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Eingaben */
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    background: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #005fa3;
+}
+
+/* Ergebnisbox */
+.result-box {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: inset 0px 2px 6px rgba(0,0,0,0.05);
+}
+
+.result-box h2 {
+    margin: 0 0 10px 0;
+    color: #444;
+}
+
+.result-box p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+/* Fehlermeldung */
+.result-box p[style*="color:red"] {
+    font-weight: bold;
+    font-size: 16px;
+}
